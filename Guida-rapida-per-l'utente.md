@@ -1,4 +1,4 @@
-L&#39;API di RNDT per l&#39;implementazione di GeoDCAT-AP consente di trasformare i metadati dei dati documentati nel Repertorio, secondo il profilo italiano, dallo standard ISO TS 19139 allo standard DCAT-AP/DCAT-AP_IT (estensione italiana di DCAT-AP) utilizzato per i dati aperti.
+L&#39;API di RNDT per l&#39;implementazione di GeoDCAT-AP consente di trasformare i metadati dei dati documentati secondo il profilo italiano, dallo standard ISO TS 19139 allo standard DCAT-AP/DCAT-AP_IT (estensione italiana di DCAT-AP) utilizzato per i dati aperti.
 
 L&#39;API accetta sia richieste CSW (GET e POST) che richieste REST e restituisce i metadati in formato RDF/XML o JSON-LD.
 
@@ -32,7 +32,7 @@ La tipologia di richiesta CSW supportata è solo GetRecords.
 
 È necessario che nella richiesta CSW sia indicato il seguente schema di output (parametro _outputSchema_) http://www.isotc211.org/2005/gmd
 
-#### Richiesta REST
+#### Richiesta REST
 
 1. Inserire nell&#39;area di testo la richiesta REST senza includere il server (_http://geodati.gov.it/RNDT/rest/find/document_) e impostare i parametri come indicato innanzi. In questo caso, i valori ammissibili per il parametro &quot;_Trasformazione di output_&quot; sono solo &quot;_GeoDCAT-AP\_IT_&quot; o &quot;_DCAT-AP\_IT_&quot;.
 2. Premere, quindi, il tasto **Trasforma**.
