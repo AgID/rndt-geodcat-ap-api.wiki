@@ -2,8 +2,6 @@ L&#39;API di RNDT per l&#39;implementazione di GeoDCAT-AP consente di trasformar
 
 L&#39;API accetta sia richieste CSW (GET e POST) che richieste REST e restituisce i metadati in formato RDF/XML o JSON-LD.
 
-Le richieste REST 
-
 ## Istruzioni per l'utilizzo
 
 Di seguito alcune istruzioni su come utilizzare l&#39;API.
@@ -58,8 +56,9 @@ In alternativa, è possibile ottenere l&#39;URL della richiesta REST dalla pagin
 
 A prescindere dal tipo di richiesta (CSW o REST), nell&#39;area di testo inferiore, viene reso disponibile l&#39;URL della richiesta all&#39;API GeoDCAT-AP avente il seguente formato:
 
-
-https://geodati.gov.it/geodcat-ap\_it/index.php? **outputTransformation** =dcatap\_it&amp; **inputFormat** =CSW&amp; **outputFormat** =JSON&amp; **src** =...
+```html
+https://geodati.gov.it/geodcat-ap\_it/index.php?outputTransformation=dcatap\_it&amp;inputFormat=CSW&amp;outputFormat=JSON&amp;src=...
+```
 
 Nell&#39;URL è presente un altro parametro, _src_, non riportato nella tabella di cui sopra. Esso contiene la richiesta (CSW o REST), inserita nell&#39;area di testo.
 
