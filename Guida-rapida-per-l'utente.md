@@ -38,16 +38,18 @@ La tipologia di richiesta CSW supportata è solo GetRecords.
 
 #### Richiesta REST
 
+Le richieste REST ammesse sono quelle coerenti con le API del RNDT. Informazioni utili per la composizione delle richieste REST sono disponibili nella [pagina dedicata alle API REST](https://geodati.gov.it/geoportale/strumenti/api-rest).
+
+I passi da seguire per l'utilizzo dell'API GeoDCAT-AP con le richieste REST sono i seguenti:
+
 1. Inserire nell&#39;area di testo la richiesta REST senza includere il server (es. _http://geodati.gov.it/RNDT/rest/find/document_) e impostare i parametri come indicato innanzi. In questo caso, i valori ammissibili per il parametro &quot;_Trasformazione di output_&quot; sono solo &quot;_GeoDCAT-AP\_IT_&quot; o &quot;_DCAT-AP\_IT_&quot;.
 2. Premere, quindi, il tasto **Trasforma**.
-
-Informazioni utili per la composizione delle richieste REST sono disponibili nella [pagina dedicata alle API REST](https://geodati.gov.it/geoportale/strumenti/api-rest).
 
 In alternativa, è possibile ottenere l&#39;URL della richiesta REST dalla pagina della [ricerca dettagliata](https://geodati.gov.it/geoportale/ricerca-dettagliata) seguendo i seguenti passi:
 
 1. Impostare i criteri di ricerca di interesse;
-2. C ![](RackMultipart20200922-4-1ff2ugm_html_fd32ae614b3b0981.png) liccare sul tasto &quot;Anteprima&quot;;
-3. Nell&#39;elenco dei risultati, cliccare sull&#39;icona che appare in alto a destra;
+2. Cliccare sul tasto &quot;Anteprima&quot;;
+3. Nell&#39;elenco dei risultati, cliccare sull&#39;icona <img width="17" height="16" alt="rest-link" src="https://github.com/AgID/rndt-geodcat-ap-api/blob/master/images/link.png"> che appare in alto a destra;
 4. Copiare l&#39;URL della richiesta;
 5. Decodificare l&#39;URL utilizzando appositi tool (per es. l&#39;_URL encoder/decoder_ disponibile qui: [https://meyerweb.com/eric/tools/dencoder/](https://meyerweb.com/eric/tools/dencoder/));
 6. Copiare la richiesta decodificata e incollare solo la parte dell&#39;URL dopo il simbolo &quot;?&quot; nell&#39;area di testo.
