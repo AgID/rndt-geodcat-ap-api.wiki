@@ -59,7 +59,7 @@ In alternativa, è possibile ottenere l&#39;URL della richiesta REST dalla pagin
 A prescindere dal tipo di richiesta (CSW o REST), nell&#39;area di testo inferiore, viene reso disponibile l&#39;URL della richiesta all&#39;API GeoDCAT-AP avente il formato riportato nell'esempio seguente:
 
 ```html
-https://geodati.gov.it/geodcat-ap_it/index.php?outputTransformation=dcatap_it&amp;inputFormat=CSW&amp;outputFormat=JSON&amp;src=...
+https://geodati.gov.it/geodcat-ap_it/index.php?outputTransformation=dcatap_it&inputFormat=CSW&outputFormat=JSON&src=...
 ```
 
 Nell&#39;URL è presente un altro parametro, _src_, non riportato nella tabella di cui sopra. Esso contiene la richiesta (CSW o REST), inserita nell&#39;area di testo.
