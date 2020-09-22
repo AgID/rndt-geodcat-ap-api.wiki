@@ -2,24 +2,30 @@ L&#39;API di RNDT per l&#39;implementazione di GeoDCAT-AP consente di trasformar
 
 L&#39;API accetta sia richieste CSW (GET e POST) che richieste REST e restituisce i metadati in formato RDF/XML o JSON-LD.
 
+Le richieste REST 
+
 ## Istruzioni per l'utilizzo
 
 Di seguito alcune istruzioni su come utilizzare l&#39;API.
 
 ### Sezione superiore: richieste GET
 
+<p align="center">
+  <img width="533" height="650" alt="geodcat-ap-homepage" src="https://github.com/AgID/rndt-geodcat-ap-api/blob/master/images/geodcat-ap-it_homepage.png">
+</p>
+
 La sezione consente di inserire una richiesta nell&#39;area di testo e di impostare i parametri riportati nella seguente tabella (tra parentesi il valore da utilizzare nell&#39;URL dell&#39;API che appare nell&#39;area di testo inferiore).
 
-| **Parametro** | **Descrizione** | **Valori possibili** |
-| --- | --- | --- |
+| **Parametro** | **Descrizione** | **Valori possibili** | *Note** |
+| --- | --- | --- | --- |
 | Trasformazione di output (_outputTranformation_) | Il profilo da utilizzare per la trasformazione. | GeoDCAT-AP\_IT (_geodcatap\_it_) | comprende la codifica per **tutti** i metadati. |
-| DCAT-AP\_IT (_dcatap\_it_) | comprende la codifica dei **soli** metadati che hanno una corrispondenza con le proprietà di DCAT-AP\_IT |
-| GeoDCAT-AP (_extended_) | comprende la codifica per **tutti** i metadati con riferimento a INSPIRE e il core ISO 19115 (non include quindi le estensioni italiane) |
-| DCAT-AP (_core_) | comprende la codifica dei **soli** metadati che hanno una corrispondenza con le proprietà di DCAT-AP (non include quindi le estensioni italiane). |
+||| DCAT-AP\_IT (_dcatap\_it_) | comprende la codifica dei **soli** metadati che hanno una corrispondenza con le proprietà di DCAT-AP\_IT |
+||| GeoDCAT-AP (_extended_) | comprende la codifica per **tutti** i metadati con riferimento a INSPIRE e il core ISO 19115 (non include quindi le estensioni italiane) |
+||| DCAT-AP (_core_) | comprende la codifica dei **soli** metadati che hanno una corrispondenza con le proprietà di DCAT-AP (non include quindi le estensioni italiane). |
 | Formato di input (_inputFormat_) | Tipo di richiesta con riferimento all&#39;interfaccia. | CSW |
-| REST |
+||| REST |
 | Formato di output (_outputFormat_) | Formato dei dati restituiti dall&#39;API | RDF/XML (xml) |
-| JSON-LD (json) |
+||| JSON-LD (json) |
 
 #### Richiesta CSW GET
 
@@ -34,7 +40,7 @@ La tipologia di richiesta CSW supportata è solo GetRecords.
 
 #### Richiesta REST
 
-1. Inserire nell&#39;area di testo la richiesta REST senza includere il server (_http://geodati.gov.it/RNDT/rest/find/document_) e impostare i parametri come indicato innanzi. In questo caso, i valori ammissibili per il parametro &quot;_Trasformazione di output_&quot; sono solo &quot;_GeoDCAT-AP\_IT_&quot; o &quot;_DCAT-AP\_IT_&quot;.
+1. Inserire nell&#39;area di testo la richiesta REST senza includere il server (es. _http://geodati.gov.it/RNDT/rest/find/document_) e impostare i parametri come indicato innanzi. In questo caso, i valori ammissibili per il parametro &quot;_Trasformazione di output_&quot; sono solo &quot;_GeoDCAT-AP\_IT_&quot; o &quot;_DCAT-AP\_IT_&quot;.
 2. Premere, quindi, il tasto **Trasforma**.
 
 Informazioni utili per la composizione delle richieste REST sono disponibili nella [pagina dedicata alle API REST](https://geodati.gov.it/geoportale/strumenti/api-rest).
