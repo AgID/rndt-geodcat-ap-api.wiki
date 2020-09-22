@@ -1,1 +1,1 @@
-Welcome to the rndt-geodcat-ap-api wiki!
+Welcome to the **RNDT GeoDCAT-AP API** wiki!
