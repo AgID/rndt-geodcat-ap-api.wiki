@@ -65,6 +65,10 @@ Nell&#39;URL è presente un altro parametro, _src_, non riportato nella tabella 
 
 ### Sezione inferiore: richieste POST
 
+<p align="center">
+  <img width="529" height="236" alt="geodcat-ap-homepage-post" src="https://github.com/AgID/rndt-geodcat-ap-api/blob/master/images/geodcat-ap-it_homepage-post.png">
+</p>
+
 1. Inserire nell&#39;area di testo la richiesta CSW POST e impostare i parametri come indicato per la sezione superiore. Anche in questo caso, i valori ammissibili per il parametro &quot;_Trasformazione di output_&quot; sono solo &quot;_GeoDCAT-AP\_IT_&quot; o &quot;_DCAT-AP\_IT_&quot;. Non compare, inoltre, il parametro &quot;_Formato di input_&quot; in quanto l&#39;unico valore possibile sarebbe &quot;_CSW_&quot;.
 2. Premere il tasto **Trasforma**.
 
