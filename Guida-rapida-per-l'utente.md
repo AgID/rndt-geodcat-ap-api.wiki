@@ -14,7 +14,7 @@ Di seguito alcune istruzioni su come utilizzare l&#39;API.
 
 La sezione consente di inserire una richiesta nell&#39;area di testo e di impostare i parametri riportati nella seguente tabella (tra parentesi il valore da utilizzare nell&#39;URL dell&#39;API che appare nell&#39;area di testo inferiore).
 
-| **Parametro** | **Descrizione** | **Valori possibili** | *Note** |
+| **Parametro** | **Descrizione** | **Valori possibili** | **Note** |
 | --- | --- | --- | --- |
 | Trasformazione di output (_outputTranformation_) | Il profilo da utilizzare per la trasformazione. | GeoDCAT-AP\_IT (_geodcatap\_it_) | comprende la codifica per **tutti** i metadati. |
 ||| DCAT-AP\_IT (_dcatap\_it_) | comprende la codifica dei **soli** metadati che hanno una corrispondenza con le proprietà di DCAT-AP\_IT |
